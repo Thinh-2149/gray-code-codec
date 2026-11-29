@@ -1,6 +1,6 @@
-# 4-Bit Gray Code Encoder & Decoder in SystemVerilog
+# 4-Bit Gray Code Encoder & Decoder
 
-[Open the interactive lab](https://thinh-2149.github.io/systemverilog-gray-code/)
+[Open the interactive lab](https://thinh-2149.github.io/gray-code-codec/)
 
 The encoder and decoder are separate combinational paths for unsigned four-bit words.
 
@@ -40,4 +40,4 @@ yosys -p 'read_verilog -sv rtl.sv; synth -top circuit; check -assert; stat'
 node build.cjs
 ```
 
-Open `dist/index.html` to see the lab with recorded samples. For the standalone model, open `lab.html` directly. The `verification` artifact includes `trace.vcd`, `trace.tsv`, `vectors.hex`, and `synthesis.txt`. [View the verification run](https://github.com/Thinh-2149/systemverilog-gray-code/actions/runs/46258689385).
+Open `dist/index.html` to see the lab with recorded samples. For the standalone model, open `lab.html` directly. The `verification` artifact includes `trace.vcd`, `trace.tsv`, `vectors.hex`, and `synthesis.txt`. [View the verification run](https://github.com/Thinh-2149/gray-code-codec/actions/runs/46258689385).
